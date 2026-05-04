@@ -1,0 +1,44 @@
+.homeContainer {
+    text-align: center;
+}
+
+.homeContainer h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.homeContainer > p {
+    font-size: 1.3rem;
+    color: #667eea;
+    margin-bottom: 50px;
+    font-weight: 500;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+    animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .homeContainer h1 {
+        font-size: 2rem;
+    }
+
+    .homeContainer > p {
+        font-size: 1.1rem;
+    }
+}

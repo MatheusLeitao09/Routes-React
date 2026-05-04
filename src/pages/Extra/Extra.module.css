@@ -1,0 +1,49 @@
+.equipe {
+    text-align: center;
+}
+
+.membros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.membro {
+    padding: 30px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.1);
+    transition: all 0.3s ease;
+}
+
+.membro:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(102, 126, 234, 0.2);
+}
+
+.fotoPlaceholder {
+    font-size: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+}
+
+.membro h4 {
+    font-size: 1.3rem;
+    margin: 20px 0 10px;
+    color: #2d3748;
+    font-weight: 600;
+}
+
+.membro p {
+    color: #667eea;
+    margin: 0;
+    font-weight: 500;
+}
